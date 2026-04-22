@@ -1,0 +1,7 @@
+C:\Users\Pedro.hbaraujo5\source\repos\ConsoleApp5\ConsoleApp5\bin\Debug\ConsoleApp5.exe.config
+C:\Users\Pedro.hbaraujo5\source\repos\ConsoleApp5\ConsoleApp5\bin\Debug\ConsoleApp5.exe
+C:\Users\Pedro.hbaraujo5\source\repos\ConsoleApp5\ConsoleApp5\bin\Debug\ConsoleApp5.pdb
+C:\Users\Pedro.hbaraujo5\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\ConsoleApp5.csproj.AssemblyReference.cache
+C:\Users\Pedro.hbaraujo5\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\ConsoleApp5.csproj.CoreCompileInputs.cache
+C:\Users\Pedro.hbaraujo5\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\ConsoleApp5.exe
+C:\Users\Pedro.hbaraujo5\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\ConsoleApp5.pdb
